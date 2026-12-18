@@ -1,0 +1,75 @@
+{
+  "name": "domain-tld-prices",
+  "title": "Hostloupe domain (tld) price history",
+  "description": "Dated registration, renewal and transfer prices for domain extensions (.com, .net, .io and more) at major registrars, checked by hand on each registrar's official price list.",
+  "homepage": "https://hostloupe.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "tld-prices",
+      "path": "data/tld-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Day the price was checked (YYYY-MM-DD)",
+            "type": "date"
+          },
+          {
+            "name": "registrar",
+            "description": "Registrar id (slug)",
+            "type": "string"
+          },
+          {
+            "name": "registrar_name",
+            "description": "Registrar name",
+            "type": "string"
+          },
+          {
+            "name": "tld",
+            "description": "Domain extension, e.g. `.com`",
+            "type": "string"
+          },
+          {
+            "name": "register_usd_year",
+            "description": "First-year registration price, US$",
+            "type": "number"
+          },
+          {
+            "name": "renew_usd_year",
+            "description": "Renewal price per year, US$",
+            "type": "number"
+          },
+          {
+            "name": "transfer_usd",
+            "description": "Transfer-in price, US$ (empty if not listed)",
+            "type": "number"
+          },
+          {
+            "name": "whois_privacy",
+            "description": "WHOIS privacy terms, e.g. \"Free\"",
+            "type": "string"
+          },
+          {
+            "name": "note",
+            "description": "Short public note, e.g. \"first year only\"",
+            "type": "string"
+          },
+          {
+            "name": "history_url",
+            "description": "Page on hostloupe.com with the full history",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
